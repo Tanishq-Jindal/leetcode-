@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0349-intersection-of-two-arrays) |
+| [0451-sort-characters-by-frequency](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0451-sort-characters-by-frequency) |
 | [0771-jewels-and-stones](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0412-fizz-buzz) |
+| [0451-sort-characters-by-frequency](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0451-sort-characters-by-frequency) |
 | [0771-jewels-and-stones](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0771-jewels-and-stones) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Tanishq-Jindal/leetcode-/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Tanishq-Jindal/leetcode-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0349-intersection-of-two-arrays) |
+| [0451-sort-characters-by-frequency](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0451-sort-characters-by-frequency) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0977-squares-of-a-sorted-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Tanishq-Jindal/leetcode-/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Tanishq-Jindal/leetcode-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -311,4 +314,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0142-linked-list-cycle-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0451-sort-characters-by-frequency) |
+## Counting
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
