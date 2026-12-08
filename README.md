@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0094-binary-tree-inorder-traversal) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Depth-First Search
 |  |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0094-binary-tree-inorder-traversal) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Dynamic Programming
 |  |
@@ -340,5 +342,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0783-minimum-distance-between-bst-nodes) |
 <!---LeetCode Topics End-->
