@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0283-move-zeroes) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0086-partition-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0206-reverse-linked-list) |
 ## Recursion
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0451-sort-characters-by-frequency) |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0148-sort-list) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
 |  |
@@ -347,4 +351,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0783-minimum-distance-between-bst-nodes) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
