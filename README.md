@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0451-sort-characters-by-frequency) |
 | [0771-jewels-and-stones](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0771-jewels-and-stones) |
+| [3842-toggle-light-bulbs](https://github.com/Tanishq-Jindal/leetcode-/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/Tanishq-Jindal/leetcode-/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Tanishq-Jindal/leetcode-/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Tanishq-Jindal/leetcode-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3842-toggle-light-bulbs](https://github.com/Tanishq-Jindal/leetcode-/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0977-squares-of-a-sorted-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Tanishq-Jindal/leetcode-/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Tanishq-Jindal/leetcode-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Tanishq-Jindal/leetcode-/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Tanishq-Jindal/leetcode-/tree/master/0412-fizz-buzz) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Tanishq-Jindal/leetcode-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Tanishq-Jindal/leetcode-/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
